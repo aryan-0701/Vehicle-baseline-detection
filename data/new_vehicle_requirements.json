@@ -1,0 +1,10 @@
+{
+ "vehicle_name": "Compact Utility Runner",
+ "requirements": [
+  "engine displacement greater than 1.5 liters",
+  "fuel efficiency above 25 mpg",
+  "manual transmission",
+  "rear wheel drive",
+  "diesel fuel type"
+ ]
+}
